@@ -1,0 +1,62 @@
+============================= test session starts ==============================
+collecting ... collected 57 items
+
+tests/test_agent.py::test_validator_rejects
+tests/test_agent.py::test_validator_rejects
+tests/test_agent.py::test_validator_rejects
+tests/test_agent.py::test_validator_rejects
+tests/test_agent.py::test_validator_rejects
+tests/test_agent.py::test_validator_rejects
+tests/test_agent.py::test_validator_rejects
+tests/test_agent.py::test_validator_rejects
+tests/test_agent.py::test_validator_drops_empty_optional_argument PASSED
+tests/test_agent.py::test_parse_decision_rejects
+tests/test_agent.py::test_parse_decision_rejects
+tests/test_agent.py::test_parse_decision_rejects
+tests/test_agent.py::test_search_read_finish PASSED
+tests/test_agent.py::test_unknown_action_becomes_observation PASSED
+tests/test_agent.py::test_stops_at_max_steps PASSED
+tests/test_agent.py::test_transient_errors_are_limited PASSED
+tests/test_agent.py::test_fatal_error_stops PASSED
+tests/test_agent.py::test_finish_without_search_is_rejected PASSED
+tests/test_agent.py::test_invented_citation_is_rejected PASSED
+tests/test_agent.py::test_answer_without_citations_is_rejected_once PASSED
+tests/test_agent.py::test_long_observation_is_truncated PASSED
+tests/test_agent.py::test_check_citations PASSED
+tests/test_chunker.py::test_chunks_follow_headings PASSED
+tests/test_chunker.py::test_embed_text_has_context_without_wikilinks PASSED
+tests/test_chunker.py::test_comment_in_code_block_is_not_a_heading PASSED
+tests/test_chunker.py::test_sibling_heading_replaces_previous PASSED
+tests/test_chunker.py::test_pack_respects_limit_and_keeps_all_words PASSED
+tests/test_eval.py::test_hit_and_mrr PASSED
+tests/test_eval.py::test_calibration PASSED
+tests/test_store.py::test_incremental_indexing PASSED
+tests/test_store.py::test_failed_embedding_keeps_old_chunks PASSED
+tests/test_store.py::test_search_and_tag_filter PASSED
+tests/test_store.py::test_empty_index PASSED
+tests/test_store.py::test_embedder_mismatch PASSED
+tests/test_tools.py::test_search_returns_citable_fragments PASSED
+tests/test_tools.py::test_threshold_gives_not_found PASSED
+tests/test_tools.py::test_read_note PASSED
+tests/test_tools.py::test_read_note_rejects_outside_path PASSED
+tests/test_tools.py::test_note_cannot_close_its_wrapper PASSED
+tests/test_tools.py::test_write_note_only_to_inbox PASSED
+tests/test_tools.py::test_write_note_needs_approval PASSED
+tests/test_vault.py::test_properties_links_and_tags PASSED
+tests/test_vault.py::test_tags_may_be_a_string PASSED
+tests/test_vault.py::test_service_folders_are_skipped PASSED
+tests/test_vault.py::test_strip_wikilinks PASSED
+tests/test_vault.py::test_resolve_note
+tests/test_vault.py::test_resolve_note
+tests/test_vault.py::test_resolve_note
+tests/test_vault.py::test_resolve_note
+tests/test_vault.py::test_path_outside_vault_is_rejected
+tests/test_vault.py::test_path_outside_vault_is_rejected
+tests/test_vault.py::test_path_outside_vault_is_rejected
+tests/test_vault.py::test_path_outside_vault_is_rejected
+tests/test_vault.py::test_path_outside_vault_is_rejected
+tests/test_vault.py::test_path_outside_vault_is_rejected
+tests/test_vault.py::test_symlink_outside_vault_is_rejected PASSED
+tests/test_vault.py::test_check_vault_reports_problems PASSED
+
+============================== 57 passed in 1.46s ==============================

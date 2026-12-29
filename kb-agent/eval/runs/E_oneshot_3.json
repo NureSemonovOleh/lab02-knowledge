@@ -1,0 +1,20 @@
+{
+  "mode": "oneshot",
+  "model": "gemini-3.5-flash-lite",
+  "goal": "Який системний WIP-ліміт і який 85-й перцентиль cycle time у проєкті BudgetFlow?",
+  "stop_reason": "finish",
+  "steps": 1,
+  "llm_calls": 1,
+  "embedding_calls": 0,
+  "seconds": 1.52,
+  "input_tokens": 29,
+  "output_tokens": 158,
+  "citations": {
+    "cited": 0,
+    "valid": 0,
+    "invalid": [],
+    "grounded": false
+  },
+  "final_answer": "На жаль, у мене немає доступу до реальних операційних даних, бази даних Jira, дощок Kanban чи внутрішньої звітності проєкту **BudgetFlow**. Я — штучний інтелект і не маю контексту вашої компанії чи конкретного проєкту, якщо ви не наведете ці дані в тексті запиту.\n\nЯкщо ви надасте мені експорт даних (наприклад, таблицю зі значеннями Cycle Time для завдань або інформацію про налаштування дошки), я з радістю допоможу вам:\n1. Розрахувати 85-й перцентиль (85th percentile Cycle Time).\n2. Проаналізувати поточний системний WIP (Work in Progress) ліміт.",
+  "trace": []
+}

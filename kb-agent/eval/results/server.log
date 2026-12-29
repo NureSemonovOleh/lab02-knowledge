@@ -1,0 +1,19 @@
+$ CHROMA_HOST=localhost python -m kb.indexer
+index: added 0, updated 0, unchanged 18, deleted 0, chunks written 0
+collection 'obsidian_kb': 92 chunks, embedding calls: 0, time: 0.0 s
+$ CHROMA_HOST=localhost python main.py "Яка тривалість Daily Scrum?"
+
+STEP 1
+  ACTION:      search_knowledge {'query': 'Daily Scrum тривалість'}
+  DECISION:    Шукаю інформацію про тривалість Daily Scrum в базі знань.
+  OBSERVATION: <fragment source="[[Sprint Planning#Тривалість зустрічі]]" path="Scrum і Kanban/Sprint Planning.md" distance=" ... (1985 chars)
+
+STEP 2
+  ACTION:      finish {'answer': 'Тривалість Daily Scrum становить до 15 хвилин [[Scrum#Ролі, події та артефакти]].'}
+  DECISION:    Знайдено точну інформацію про тривалість Daily Scrum у базі знань.
+
+FINAL ANSWER:
+Тривалість Daily Scrum становить до 15 хвилин [[Scrum#Ролі, події та артефакти]].
+
+[agent] steps: 2, LLM calls: 2, embedding calls: 1, stop: finish, time: 3.32 s
+citations: {"cited": 1, "valid": 1, "invalid": [], "grounded": true}

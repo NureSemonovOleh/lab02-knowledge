@@ -1,0 +1,4 @@
+eval/traces/1_metrics.json: {"cited": 17, "valid": 17, "invalid": [], "grounded": true}
+eval/traces/2_little.json: {"cited": 3, "valid": 3, "invalid": [], "grounded": true}
+eval/traces/3_retro.json: {"cited": 3, "valid": 3, "invalid": [], "grounded": true}
+eval/traces/4_kanban.json: {"cited": 6, "valid": 6, "invalid": [], "grounded": true}

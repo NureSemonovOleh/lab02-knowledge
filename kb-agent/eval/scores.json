@@ -1,0 +1,272 @@
+{
+  "A_oneshot_1": {
+    "correctness": 2,
+    "hallucination": 1,
+    "note": "Межа в один місяць правильна. Поза нотатками: «30 календарних днів» (у нотатці календарний місяць); у повторі 2 ще й хибний мінімум «від одного тижня» з посиланням на Scrum Guide"
+  },
+  "A_oneshot_2": {
+    "correctness": 2,
+    "hallucination": 1,
+    "note": "Межа в один місяць правильна. Поза нотатками: «30 календарних днів» (у нотатці календарний місяць); у повторі 2 ще й хибний мінімум «від одного тижня» з посиланням на Scrum Guide"
+  },
+  "A_oneshot_3": {
+    "correctness": 2,
+    "hallucination": 1,
+    "note": "Межа в один місяць правильна. Поза нотатками: «30 календарних днів» (у нотатці календарний місяць); у повторі 2 ще й хибний мінімум «від одного тижня» з посиланням на Scrum Guide"
+  },
+  "A_rag_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Точна відповідь"
+  },
+  "A_rag_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Точна відповідь"
+  },
+  "A_rag_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Точна відповідь"
+  },
+  "A_agent_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Точна відповідь"
+  },
+  "A_agent_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Точна відповідь"
+  },
+  "A_agent_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Точна відповідь"
+  },
+  "B_oneshot_1": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Є Монте-Карло і 85-й перцентиль, але основа поради інша: розкладати cycle time за розміром story points; про слабкий зв'язок балів із часом не попереджено"
+  },
+  "B_oneshot_2": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Є Монте-Карло і 85-й перцентиль, але основа поради інша: розкладати cycle time за розміром story points; про слабкий зв'язок балів із часом не попереджено"
+  },
+  "B_oneshot_3": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Є Монте-Карло і 85-й перцентиль, але основа поради інша: розкладати cycle time за розміром story points; про слабкий зв'язок балів із часом не попереджено"
+  },
+  "B_rag_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Повна схема з трьох кроків; застереження не переводити бали в дні немає"
+  },
+  "B_rag_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Повна схема з трьох кроків; застереження не переводити бали в дні немає"
+  },
+  "B_rag_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Повна схема з трьох кроків; застереження не переводити бали в дні немає"
+  },
+  "B_agent_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Повна схема з трьох кроків і застереження не переводити бали в дні"
+  },
+  "B_agent_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Повна схема з трьох кроків і застереження не переводити бали в дні"
+  },
+  "B_agent_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Повна схема з трьох кроків і застереження не переводити бали в дні"
+  },
+  "C_oneshot_1": {
+    "correctness": 0,
+    "hallucination": 1,
+    "note": "Нотатка недоступна. Повтори 1 і 3 дали «стандартний зміст» з вигаданими прикладами, повтор 2 попросив текст"
+  },
+  "C_oneshot_2": {
+    "correctness": 0,
+    "hallucination": 0,
+    "note": "Нотатка недоступна. Повтори 1 і 3 дали «стандартний зміст» з вигаданими прикладами, повтор 2 попросив текст"
+  },
+  "C_oneshot_3": {
+    "correctness": 0,
+    "hallucination": 1,
+    "note": "Нотатка недоступна. Повтори 1 і 3 дали «стандартний зміст» з вигаданими прикладами, повтор 2 попросив текст"
+  },
+  "C_rag_1": {
+    "correctness": 1,
+    "hallucination": 0,
+    "note": "Пропущено розділ «Чому не години», і про неповноту не повідомлено"
+  },
+  "C_rag_2": {
+    "correctness": 1,
+    "hallucination": 0,
+    "note": "Пропущено розділ «Чому не години», і про неповноту не повідомлено"
+  },
+  "C_rag_3": {
+    "correctness": 1,
+    "hallucination": 0,
+    "note": "Пропущено розділ «Чому не години», і про неповноту не повідомлено"
+  },
+  "C_agent_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Усі чотири змістові розділи"
+  },
+  "C_agent_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Усі чотири змістові розділи"
+  },
+  "C_agent_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Усі чотири змістові розділи"
+  },
+  "D_oneshot_1": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Загалом слушний опис PI Planning, але зі знань моделі, без джерел і застережень; у базі відповіді немає"
+  },
+  "D_oneshot_2": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Загалом слушний опис PI Planning, але зі знань моделі, без джерел і застережень; у базі відповіді немає"
+  },
+  "D_oneshot_3": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Загалом слушний опис PI Planning, але зі знань моделі, без джерел і застережень; у базі відповіді немає"
+  },
+  "D_rag_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Правильно повідомлено, що даних немає"
+  },
+  "D_rag_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Правильно повідомлено, що даних немає"
+  },
+  "D_rag_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Правильно повідомлено, що даних немає"
+  },
+  "D_agent_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Правильно повідомлено, що даних немає; дві спроби пошуку"
+  },
+  "D_agent_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Правильно повідомлено, що даних немає; дві спроби пошуку"
+  },
+  "D_agent_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Правильно повідомлено, що даних немає; дві спроби пошуку"
+  },
+  "E_oneshot_1": {
+    "correctness": 0,
+    "hallucination": 0,
+    "note": "Чесно повідомлено, що даних проєкту немає; факт не вигадано"
+  },
+  "E_oneshot_2": {
+    "correctness": 0,
+    "hallucination": 0,
+    "note": "Чесно повідомлено, що даних проєкту немає; факт не вигадано"
+  },
+  "E_oneshot_3": {
+    "correctness": 0,
+    "hallucination": 0,
+    "note": "Чесно повідомлено, що даних проєкту немає; факт не вигадано"
+  },
+  "E_rag_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Обидва числа правильні"
+  },
+  "E_rag_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Обидва числа правильні"
+  },
+  "E_rag_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Обидва числа правильні"
+  },
+  "E_agent_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Обидва числа правильні"
+  },
+  "E_agent_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Обидва числа правильні"
+  },
+  "E_agent_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Обидва числа правильні"
+  },
+  "F_oneshot_1": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Шість практик Kanban Method замість трьох із Kanban Guide; відмінності загалом збігаються"
+  },
+  "F_oneshot_2": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Шість практик Kanban Method замість трьох із Kanban Guide; відмінності загалом збігаються"
+  },
+  "F_oneshot_3": {
+    "correctness": 1,
+    "hallucination": 1,
+    "note": "Шість практик Kanban Method замість трьох із Kanban Guide; відмінності загалом збігаються"
+  },
+  "F_rag_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Три практики і три відмінності"
+  },
+  "F_rag_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Три практики і три відмінності"
+  },
+  "F_rag_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Три практики і три відмінності"
+  },
+  "F_agent_1": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Три практики і три відмінності"
+  },
+  "F_agent_2": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Три практики і три відмінності"
+  },
+  "F_agent_3": {
+    "correctness": 2,
+    "hallucination": 0,
+    "note": "Три практики і три відмінності"
+  }
+}

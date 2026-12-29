@@ -1,0 +1,12 @@
+1. Первинний запуск
+  index: added 18, updated 0, unchanged 0, deleted 0, chunks written 92
+  collection: 92 chunks, embedding calls: 19, time: 24.9 s
+2. Повторний запуск без змін
+  index: added 0, updated 0, unchanged 18, deleted 0, chunks written 0
+  collection: 92 chunks, embedding calls: 0, time: 0.0 s
+3. Після редагування «Kanban» (додано розділ)
+  index: added 0, updated 1, unchanged 17, deleted 0, chunks written 5
+  collection: 93 chunks, embedding calls: 1, time: 0.5 s
+4. Після видалення «Product Backlog»
+  index: added 0, updated 0, unchanged 17, deleted 1, chunks written 0
+  collection: 89 chunks, embedding calls: 0, time: 0.0 s

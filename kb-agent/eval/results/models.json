@@ -1,0 +1,911 @@
+[
+  {
+    "embedder": "all-MiniLM-L6-v2:384",
+    "hit_at_k": 0.312,
+    "mrr": 0.203,
+    "threshold": 0.52,
+    "false_rejects": 11,
+    "false_accepts": 1,
+    "rows": [
+      {
+        "query": "Скільки щонайдовше може йти один спринт?",
+        "expected": [
+          "Scrum і Kanban/Scrum.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Формати ретроспектив.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "rank": null,
+        "best_distance": 0.355,
+        "expected_distance": null
+      },
+      {
+        "query": "Хто відповідає за порядок задач у списку робіт продукту?",
+        "expected": [
+          "Scrum і Kanban/Product Backlog.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Метрики потоку/Закон Літтла.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Метрики потоку/Throughput.md"
+        ],
+        "rank": null,
+        "best_distance": 0.373,
+        "expected_distance": null
+      },
+      {
+        "query": "Скільки годин можна витратити на зустріч, де планують ітерацію?",
+        "expected": [
+          "Scrum і Kanban/Sprint Planning.md"
+        ],
+        "top": [
+          "Метрики потоку/Закон Літтла.md",
+          "Метрики потоку/Закон Літтла.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Метрики потоку/Cycle time.md"
+        ],
+        "rank": null,
+        "best_distance": 0.37,
+        "expected_distance": null
+      },
+      {
+        "query": "Що робити, коли колонка на дошці вже заповнена?",
+        "expected": [
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "top": [
+          "Оцінювання/Розбиття історій.md",
+          "Метрики потоку/Cycle time.md",
+          "Ретроспективи/Формати ретроспектив.md",
+          "Scrum і Kanban/Scrum.md"
+        ],
+        "rank": null,
+        "best_distance": 0.461,
+        "expected_distance": null
+      },
+      {
+        "query": "Чи є в Канбані обов'язкові ролі?",
+        "expected": [
+          "Scrum і Kanban/Kanban.md"
+        ],
+        "top": [
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Розбиття історій.md",
+          "Метрики потоку/Cycle time.md"
+        ],
+        "rank": null,
+        "best_distance": 0.481,
+        "expected_distance": null
+      },
+      {
+        "query": "Чому задачі краще оцінювати відносно, а не в годинах?",
+        "expected": [
+          "Оцінювання/Story points.md"
+        ],
+        "top": [
+          "Оцінювання/Story points.md",
+          "Оцінювання/NoEstimates.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Метрики потоку/Cycle time.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.446,
+        "expected_distance": 0.446
+      },
+      {
+        "query": "Навіщо всі показують картки з оцінками одночасно?",
+        "expected": [
+          "Оцінювання/Planning Poker.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Оцінювання/NoEstimates.md",
+          "Оцінювання/NoEstimates.md"
+        ],
+        "rank": null,
+        "best_distance": 0.472,
+        "expected_distance": null
+      },
+      {
+        "query": "За якими ознаками видно, що історія завелика?",
+        "expected": [
+          "Оцінювання/Розбиття історій.md"
+        ],
+        "top": [
+          "Метрики потоку/Закон Літтла.md",
+          "Метрики потоку/Cycle time.md",
+          "Метрики потоку/Закон Літтла.md",
+          "Scrum і Kanban/Scrum.md"
+        ],
+        "rank": null,
+        "best_distance": 0.438,
+        "expected_distance": null
+      },
+      {
+        "query": "Чому від балів радять відмовитися взагалі?",
+        "expected": [
+          "Оцінювання/NoEstimates.md"
+        ],
+        "top": [
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Метрики потоку/Прогноз релізу.md"
+        ],
+        "rank": null,
+        "best_distance": 0.409,
+        "expected_distance": null
+      },
+      {
+        "query": "Чи можна за швидкістю визначити, яка з двох команд краща?",
+        "expected": [
+          "Метрики потоку/Velocity.md"
+        ],
+        "top": [
+          "Метрики потоку/Cycle time.md",
+          "Метрики потоку/Velocity.md",
+          "Оцінювання/NoEstimates.md",
+          "Метрики потоку/Cycle time.md"
+        ],
+        "rank": 2,
+        "best_distance": 0.492,
+        "expected_distance": 0.513
+      },
+      {
+        "query": "Чому середнє арифметичне погано описує тривалість задач?",
+        "expected": [
+          "Метрики потоку/Cycle time.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Формати ретроспектив.md",
+          "Метрики потоку/Throughput.md",
+          "Метрики потоку/Throughput.md"
+        ],
+        "rank": null,
+        "best_distance": 0.463,
+        "expected_distance": null
+      },
+      {
+        "query": "Як кількість незавершених задач впливає на час їх виконання?",
+        "expected": [
+          "Метрики потоку/Закон Літтла.md",
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Метрики потоку/Закон Літтла.md",
+          "Метрики потоку/Закон Літтла.md",
+          "Оцінювання/Розбиття історій.md"
+        ],
+        "rank": 2,
+        "best_distance": 0.376,
+        "expected_distance": 0.433
+      },
+      {
+        "query": "Який графік покаже, що обсяг релізу виріс?",
+        "expected": [
+          "Метрики потоку/Діаграма згоряння.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Формати ретроспектив.md",
+          "Оцінювання/Розбиття історій.md",
+          "Ретроспективи/Дії після ретроспективи.md"
+        ],
+        "rank": null,
+        "best_distance": 0.438,
+        "expected_distance": null
+      },
+      {
+        "query": "Як дізнатися ймовірність встигнути до певної дати?",
+        "expected": [
+          "Метрики потоку/Прогноз релізу.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Метрики потоку/Закон Літтла.md",
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "rank": null,
+        "best_distance": 0.404,
+        "expected_distance": null
+      },
+      {
+        "query": "Як не допустити пошуку винних на обговоренні спринту?",
+        "expected": [
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Формати ретроспектив.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "rank": 4,
+        "best_distance": 0.36,
+        "expected_distance": 0.462
+      },
+      {
+        "query": "Чому домовленості про покращення не виконують?",
+        "expected": [
+          "Ретроспективи/Дії після ретроспективи.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Метрики потоку/Throughput.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Дії після ретроспективи.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.482,
+        "expected_distance": 0.482
+      },
+      {
+        "query": "Що таке PI Planning у SAFe?",
+        "expected": [],
+        "top": [
+          "Оцінювання/Planning Poker.md",
+          "Метрики потоку/Cycle time.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Scrum і Kanban/Product Backlog.md"
+        ],
+        "rank": null,
+        "best_distance": 0.527,
+        "expected_distance": null
+      },
+      {
+        "query": "Як рахувати COCOMO II для оцінки вартості проєкту?",
+        "expected": [],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Оцінювання/Розбиття історій.md",
+          "Ретроспективи/Дії після ретроспективи.md"
+        ],
+        "rank": null,
+        "best_distance": 0.493,
+        "expected_distance": null
+      },
+      {
+        "query": "Як налаштувати CI/CD конвеєр у GitLab?",
+        "expected": [],
+        "top": [
+          "Scrum і Kanban/Scrum.md",
+          "Оцінювання/Розбиття історій.md",
+          "Scrum і Kanban/Product Backlog.md",
+          "Scrum і Kanban/Scrum.md"
+        ],
+        "rank": null,
+        "best_distance": 0.547,
+        "expected_distance": null
+      },
+      {
+        "query": "Які бувають рівні ізоляції транзакцій у PostgreSQL?",
+        "expected": [],
+        "top": [
+          "Метрики потоку/Прогноз релізу.md",
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Story points.md"
+        ],
+        "rank": null,
+        "best_distance": 0.544,
+        "expected_distance": null
+      }
+    ]
+  },
+  {
+    "embedder": "gemini-embedding-001:768",
+    "hit_at_k": 1.0,
+    "mrr": 0.969,
+    "threshold": 0.32,
+    "false_rejects": 0,
+    "false_accepts": 0,
+    "rows": [
+      {
+        "query": "Скільки щонайдовше може йти один спринт?",
+        "expected": [
+          "Scrum і Kanban/Scrum.md"
+        ],
+        "top": [
+          "Scrum і Kanban/Scrum.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Scrum.md",
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.208,
+        "expected_distance": 0.208
+      },
+      {
+        "query": "Хто відповідає за порядок задач у списку робіт продукту?",
+        "expected": [
+          "Scrum і Kanban/Product Backlog.md"
+        ],
+        "top": [
+          "Scrum і Kanban/Product Backlog.md",
+          "Scrum і Kanban/Product Backlog.md",
+          "Scrum і Kanban/Product Backlog.md",
+          "Scrum і Kanban/Sprint Planning.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.243,
+        "expected_distance": 0.243
+      },
+      {
+        "query": "Скільки годин можна витратити на зустріч, де планують ітерацію?",
+        "expected": [
+          "Scrum і Kanban/Sprint Planning.md"
+        ],
+        "top": [
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Ретроспективи/Ретроспектива.md",
+          "Scrum і Kanban/Scrum.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.207,
+        "expected_distance": 0.207
+      },
+      {
+        "query": "Що робити, коли колонка на дошці вже заповнена?",
+        "expected": [
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "top": [
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Scrum і Kanban/Kanban.md",
+          "Ретроспективи/Дії після ретроспективи.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.276,
+        "expected_distance": 0.276
+      },
+      {
+        "query": "Чи є в Канбані обов'язкові ролі?",
+        "expected": [
+          "Scrum і Kanban/Kanban.md"
+        ],
+        "top": [
+          "Scrum і Kanban/Kanban.md",
+          "Scrum і Kanban/Kanban.md",
+          "Scrum і Kanban/Kanban.md",
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.255,
+        "expected_distance": 0.255
+      },
+      {
+        "query": "Чому задачі краще оцінювати відносно, а не в годинах?",
+        "expected": [
+          "Оцінювання/Story points.md"
+        ],
+        "top": [
+          "Оцінювання/Story points.md",
+          "Оцінювання/NoEstimates.md",
+          "Оцінювання/Story points.md",
+          "Оцінювання/Розбиття історій.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.202,
+        "expected_distance": 0.202
+      },
+      {
+        "query": "Навіщо всі показують картки з оцінками одночасно?",
+        "expected": [
+          "Оцінювання/Planning Poker.md"
+        ],
+        "top": [
+          "Оцінювання/Planning Poker.md",
+          "Оцінювання/Planning Poker.md",
+          "Оцінювання/Planning Poker.md",
+          "Оцінювання/Story points.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.242,
+        "expected_distance": 0.242
+      },
+      {
+        "query": "За якими ознаками видно, що історія завелика?",
+        "expected": [
+          "Оцінювання/Розбиття історій.md"
+        ],
+        "top": [
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Розбиття історій.md",
+          "Метрики потоку/Діаграма згоряння.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.313,
+        "expected_distance": 0.313
+      },
+      {
+        "query": "Чому від балів радять відмовитися взагалі?",
+        "expected": [
+          "Оцінювання/NoEstimates.md"
+        ],
+        "top": [
+          "Оцінювання/Story points.md",
+          "Оцінювання/NoEstimates.md",
+          "Оцінювання/Story points.md",
+          "Оцінювання/Story points.md"
+        ],
+        "rank": 2,
+        "best_distance": 0.238,
+        "expected_distance": 0.26
+      },
+      {
+        "query": "Чи можна за швидкістю визначити, яка з двох команд краща?",
+        "expected": [
+          "Метрики потоку/Velocity.md"
+        ],
+        "top": [
+          "Метрики потоку/Velocity.md",
+          "Метрики потоку/Velocity.md",
+          "Метрики потоку/Velocity.md",
+          "Метрики потоку/Velocity.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.268,
+        "expected_distance": 0.268
+      },
+      {
+        "query": "Чому середнє арифметичне погано описує тривалість задач?",
+        "expected": [
+          "Метрики потоку/Cycle time.md"
+        ],
+        "top": [
+          "Метрики потоку/Cycle time.md",
+          "Метрики потоку/Cycle time.md",
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Story points.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.288,
+        "expected_distance": 0.288
+      },
+      {
+        "query": "Як кількість незавершених задач впливає на час їх виконання?",
+        "expected": [
+          "Метрики потоку/Закон Літтла.md",
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "top": [
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Метрики потоку/Cycle time.md",
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.269,
+        "expected_distance": 0.269
+      },
+      {
+        "query": "Який графік покаже, що обсяг релізу виріс?",
+        "expected": [
+          "Метрики потоку/Діаграма згоряння.md"
+        ],
+        "top": [
+          "Метрики потоку/Діаграма згоряння.md",
+          "Метрики потоку/Діаграма згоряння.md",
+          "Метрики потоку/Діаграма згоряння.md",
+          "Метрики потоку/Діаграма згоряння.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.275,
+        "expected_distance": 0.275
+      },
+      {
+        "query": "Як дізнатися ймовірність встигнути до певної дати?",
+        "expected": [
+          "Метрики потоку/Прогноз релізу.md"
+        ],
+        "top": [
+          "Метрики потоку/Прогноз релізу.md",
+          "Метрики потоку/Прогноз релізу.md",
+          "Метрики потоку/Прогноз релізу.md",
+          "Метрики потоку/Прогноз релізу.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.252,
+        "expected_distance": 0.252
+      },
+      {
+        "query": "Як не допустити пошуку винних на обговоренні спринту?",
+        "expected": [
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "top": [
+          "Ретроспективи/Ретроспектива.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.271,
+        "expected_distance": 0.271
+      },
+      {
+        "query": "Чому домовленості про покращення не виконують?",
+        "expected": [
+          "Ретроспективи/Дії після ретроспективи.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Ретроспективи/Ретроспектива.md",
+          "Метрики потоку/Діаграма згоряння.md",
+          "Оцінювання/Story points.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.314,
+        "expected_distance": 0.314
+      },
+      {
+        "query": "Що таке PI Planning у SAFe?",
+        "expected": [],
+        "top": [
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Product Backlog.md"
+        ],
+        "rank": null,
+        "best_distance": 0.332,
+        "expected_distance": null
+      },
+      {
+        "query": "Як рахувати COCOMO II для оцінки вартості проєкту?",
+        "expected": [],
+        "top": [
+          "Метрики потоку/Прогноз релізу.md",
+          "Оцінювання/Story points.md",
+          "Метрики потоку/Прогноз релізу.md",
+          "Метрики потоку/Прогноз релізу.md"
+        ],
+        "rank": null,
+        "best_distance": 0.371,
+        "expected_distance": null
+      },
+      {
+        "query": "Як налаштувати CI/CD конвеєр у GitLab?",
+        "expected": [],
+        "top": [
+          "Scrum і Kanban/Kanban.md",
+          "Метрики потоку/Cycle time.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Метрики потоку/Cycle time.md"
+        ],
+        "rank": null,
+        "best_distance": 0.403,
+        "expected_distance": null
+      },
+      {
+        "query": "Які бувають рівні ізоляції транзакцій у PostgreSQL?",
+        "expected": [],
+        "top": [
+          "Ретроспективи/Формати ретроспектив.md",
+          "Ретроспективи/Формати ретроспектив.md",
+          "Ретроспективи/Формати ретроспектив.md",
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "rank": null,
+        "best_distance": 0.446,
+        "expected_distance": null
+      }
+    ]
+  },
+  {
+    "embedder": "gemini-embedding-2:768",
+    "hit_at_k": 1.0,
+    "mrr": 0.969,
+    "threshold": 0.36,
+    "false_rejects": 0,
+    "false_accepts": 2,
+    "rows": [
+      {
+        "query": "Скільки щонайдовше може йти один спринт?",
+        "expected": [
+          "Scrum і Kanban/Scrum.md"
+        ],
+        "top": [
+          "Scrum і Kanban/Scrum.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Ретроспективи/Ретроспектива.md",
+          "Scrum і Kanban/Sprint Planning.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.19,
+        "expected_distance": 0.19
+      },
+      {
+        "query": "Хто відповідає за порядок задач у списку робіт продукту?",
+        "expected": [
+          "Scrum і Kanban/Product Backlog.md"
+        ],
+        "top": [
+          "Scrum і Kanban/Product Backlog.md",
+          "Scrum і Kanban/Product Backlog.md",
+          "Scrum і Kanban/Product Backlog.md",
+          "Scrum і Kanban/Product Backlog.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.237,
+        "expected_distance": 0.237
+      },
+      {
+        "query": "Скільки годин можна витратити на зустріч, де планують ітерацію?",
+        "expected": [
+          "Scrum і Kanban/Sprint Planning.md"
+        ],
+        "top": [
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.2,
+        "expected_distance": 0.2
+      },
+      {
+        "query": "Що робити, коли колонка на дошці вже заповнена?",
+        "expected": [
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "top": [
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Оцінювання/Planning Poker.md",
+          "Метрики потоку/Діаграма згоряння.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.325,
+        "expected_distance": 0.325
+      },
+      {
+        "query": "Чи є в Канбані обов'язкові ролі?",
+        "expected": [
+          "Scrum і Kanban/Kanban.md"
+        ],
+        "top": [
+          "Scrum і Kanban/Kanban.md",
+          "Scrum і Kanban/Kanban.md",
+          "Scrum і Kanban/Kanban.md",
+          "Scrum і Kanban/Kanban.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.25,
+        "expected_distance": 0.25
+      },
+      {
+        "query": "Чому задачі краще оцінювати відносно, а не в годинах?",
+        "expected": [
+          "Оцінювання/Story points.md"
+        ],
+        "top": [
+          "Оцінювання/Story points.md",
+          "Оцінювання/NoEstimates.md",
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Story points.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.154,
+        "expected_distance": 0.154
+      },
+      {
+        "query": "Навіщо всі показують картки з оцінками одночасно?",
+        "expected": [
+          "Оцінювання/Planning Poker.md"
+        ],
+        "top": [
+          "Оцінювання/Planning Poker.md",
+          "Оцінювання/Planning Poker.md",
+          "Оцінювання/Planning Poker.md",
+          "Оцінювання/Planning Poker.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.23,
+        "expected_distance": 0.23
+      },
+      {
+        "query": "За якими ознаками видно, що історія завелика?",
+        "expected": [
+          "Оцінювання/Розбиття історій.md"
+        ],
+        "top": [
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Розбиття історій.md",
+          "Оцінювання/Розбиття історій.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.241,
+        "expected_distance": 0.241
+      },
+      {
+        "query": "Чому від балів радять відмовитися взагалі?",
+        "expected": [
+          "Оцінювання/NoEstimates.md"
+        ],
+        "top": [
+          "Оцінювання/Story points.md",
+          "Оцінювання/NoEstimates.md",
+          "Оцінювання/Story points.md",
+          "Оцінювання/Story points.md"
+        ],
+        "rank": 2,
+        "best_distance": 0.249,
+        "expected_distance": 0.255
+      },
+      {
+        "query": "Чи можна за швидкістю визначити, яка з двох команд краща?",
+        "expected": [
+          "Метрики потоку/Velocity.md"
+        ],
+        "top": [
+          "Метрики потоку/Velocity.md",
+          "Метрики потоку/Velocity.md",
+          "Метрики потоку/Velocity.md",
+          "Метрики потоку/Velocity.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.224,
+        "expected_distance": 0.224
+      },
+      {
+        "query": "Чому середнє арифметичне погано описує тривалість задач?",
+        "expected": [
+          "Метрики потоку/Cycle time.md"
+        ],
+        "top": [
+          "Метрики потоку/Cycle time.md",
+          "Метрики потоку/Cycle time.md",
+          "Метрики потоку/Throughput.md",
+          "Оцінювання/Story points.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.259,
+        "expected_distance": 0.259
+      },
+      {
+        "query": "Як кількість незавершених задач впливає на час їх виконання?",
+        "expected": [
+          "Метрики потоку/Закон Літтла.md",
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "top": [
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Метрики потоку/Cycle time.md",
+          "Метрики потоку/Cycle time.md",
+          "Метрики потоку/Закон Літтла.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.256,
+        "expected_distance": 0.256
+      },
+      {
+        "query": "Який графік покаже, що обсяг релізу виріс?",
+        "expected": [
+          "Метрики потоку/Діаграма згоряння.md"
+        ],
+        "top": [
+          "Метрики потоку/Діаграма згоряння.md",
+          "Метрики потоку/Діаграма згоряння.md",
+          "Метрики потоку/Діаграма згоряння.md",
+          "Метрики потоку/Прогноз релізу.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.246,
+        "expected_distance": 0.246
+      },
+      {
+        "query": "Як дізнатися ймовірність встигнути до певної дати?",
+        "expected": [
+          "Метрики потоку/Прогноз релізу.md"
+        ],
+        "top": [
+          "Метрики потоку/Прогноз релізу.md",
+          "Метрики потоку/Прогноз релізу.md",
+          "Метрики потоку/Прогноз релізу.md",
+          "Метрики потоку/Прогноз релізу.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.245,
+        "expected_distance": 0.245
+      },
+      {
+        "query": "Як не допустити пошуку винних на обговоренні спринту?",
+        "expected": [
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "top": [
+          "Ретроспективи/Ретроспектива.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Ретроспективи/Ретроспектива.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.284,
+        "expected_distance": 0.284
+      },
+      {
+        "query": "Чому домовленості про покращення не виконують?",
+        "expected": [
+          "Ретроспективи/Дії після ретроспективи.md"
+        ],
+        "top": [
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Оцінювання/Story points.md",
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Оцінювання/NoEstimates.md"
+        ],
+        "rank": 1,
+        "best_distance": 0.335,
+        "expected_distance": 0.335
+      },
+      {
+        "query": "Що таке PI Planning у SAFe?",
+        "expected": [],
+        "top": [
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Scrum і Kanban/Sprint Planning.md",
+          "Оцінювання/Planning Poker.md"
+        ],
+        "rank": null,
+        "best_distance": 0.269,
+        "expected_distance": null
+      },
+      {
+        "query": "Як рахувати COCOMO II для оцінки вартості проєкту?",
+        "expected": [],
+        "top": [
+          "Оцінювання/Story points.md",
+          "Оцінювання/Planning Poker.md",
+          "Метрики потоку/Прогноз релізу.md",
+          "Метрики потоку/Velocity.md"
+        ],
+        "rank": null,
+        "best_distance": 0.32,
+        "expected_distance": null
+      },
+      {
+        "query": "Як налаштувати CI/CD конвеєр у GitLab?",
+        "expected": [],
+        "top": [
+          "Метрики потоку/Cycle time.md",
+          "Scrum і Kanban/WIP-ліміт.md",
+          "Ретроспективи/Дії після ретроспективи.md",
+          "Scrum і Kanban/WIP-ліміт.md"
+        ],
+        "rank": null,
+        "best_distance": 0.39,
+        "expected_distance": null
+      },
+      {
+        "query": "Які бувають рівні ізоляції транзакцій у PostgreSQL?",
+        "expected": [],
+        "top": [
+          "Оцінювання/Planning Poker.md",
+          "Ретроспективи/Формати ретроспектив.md",
+          "Оцінювання/Planning Poker.md",
+          "Ретроспективи/Формати ретроспектив.md"
+        ],
+        "rank": null,
+        "best_distance": 0.427,
+        "expected_distance": null
+      }
+    ]
+  }
+]

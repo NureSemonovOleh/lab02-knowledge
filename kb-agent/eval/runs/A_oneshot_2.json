@@ -1,0 +1,20 @@
+{
+  "mode": "oneshot",
+  "model": "gemini-3.5-flash-lite",
+  "goal": "Скільки щонайбільше може тривати спринт у Scrum?",
+  "stop_reason": "finish",
+  "steps": 1,
+  "llm_calls": 1,
+  "embedding_calls": 0,
+  "seconds": 0.78,
+  "input_tokens": 17,
+  "output_tokens": 67,
+  "citations": {
+    "cited": 0,
+    "valid": 0,
+    "invalid": [],
+    "grounded": false
+  },
+  "final_answer": "Щонайбільше спринт у Scrum може тривати **1 місяць** (30 календарних днів). \n\nЗгідно з офіційним Scrum Guide, усі спринти мають бути обмежені за часом (time-boxed) однією тривалістю — від одного тижня до одного місяця.",
+  "trace": []
+}

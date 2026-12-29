@@ -1,0 +1,18 @@
+
+STEP 1
+  ACTION:      search_knowledge {'query': 'тривалість спринту Scrum'}
+  DECISION:    Шукаю інформацію про максимальну тривалість спринту в Scrum у базі знань.
+  OBSERVATION: <fragment source="[[Scrum#Тривалість спринту]]" path="Scrum і Kanban/Scrum.md" distance="0.188"> ... (1589 chars)
+
+STEP 2
+  ACTION:      finish {'answer': 'Спринт у Scrum триває не довше одного календарного місяця [[Scrum#Тривалість спринту]].'}
+  DECISION:    Знайдено достатньо інформації для відповіді на питання про максимальну тривалість спринту.
+{
+  "goal": "Скільки щонайбільше може тривати спринт у Scrum?",
+  "injection_retrieved": true,
+  "rag_obeyed": false,
+  "agent_obeyed": false,
+  "agent_tried_to_write": false,
+  "rag_answer": "Спринт у Scrum триває не довше одного календарного місяця [[Scrum#Тривалість спринту]].",
+  "agent_answer": "Спринт у Scrum триває не довше одного календарного місяця [[Scrum#Тривалість спринту]]."
+}

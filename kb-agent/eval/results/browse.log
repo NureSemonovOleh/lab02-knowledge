@@ -1,0 +1,9 @@
+collection 'obsidian_kb': 92 chunks, {'embedder': 'gemini-embedding-001:768'}
+Scrum і Kanban/Kanban.md::0 | Kanban | kanban, процес
+    dim 768 | Kanban — стратегія оптимізації потоку створення цінності через візуалізацію робо
+Scrum і Kanban/Kanban.md::1 | Kanban > Практики Kanban | kanban, процес
+    dim 768 | Згідно з Kanban Guide, будь-яка Kanban-система спирається на три обов'язкові пра
+Scrum і Kanban/Kanban.md::2 | Kanban > Відмінність від Scrum | kanban, процес
+    dim 768 | Kanban і [[Scrum]] по-різному організовують ритм, ролі та ставлення до змін під 
+Scrum і Kanban/Kanban.md::3 | Kanban > Пов'язані нотатки | kanban, процес
+    dim 768 | - [[Scrum]] - [[WIP-ліміт]] - [[Cycle time]] - [[Throughput]]

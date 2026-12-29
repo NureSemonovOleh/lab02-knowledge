@@ -1,0 +1,1 @@
+kb.store.EmbedderMismatch: collection 'obsidian_kb' was built with gemini-embedding-001:768, current embedder is gemini-embedding-001:256; run: python -m kb.indexer --rebuild
